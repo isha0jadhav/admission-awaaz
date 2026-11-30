@@ -1,0 +1,7 @@
+services:
+  admission-awaaz:
+    build: .
+    container_name: admission-awaaz
+    ports:
+      - "3000:3000"
+    restart: unless-stopped

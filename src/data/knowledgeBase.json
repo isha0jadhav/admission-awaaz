@@ -1,0 +1,226 @@
+{
+  "institute": {
+    "name": "Sunrise Institute of Technology",
+    "shortName": "SIT",
+    "academicYear": "2026-27",
+    "helplineHours": "Monday to Saturday, 10:00 AM to 6:00 PM",
+    "visitPolicy": "Campus visits are available Monday to Saturday, 10:00 AM to 6:00 PM by prior callback appointment.",
+    "antiRagging": "SIT enforces a strict zero-tolerance anti-ragging policy with a dedicated 24/7 campus anti-ragging committee.",
+    "sourceTag": "Verified Admission Sheet 2026-27"
+  },
+  "courses": {
+    "computer": {
+      "id": "computer",
+      "displayName": "B.Tech Computer Engineering",
+      "shortName": "Computer",
+      "annualTuition": 120000,
+      "intake": 120,
+      "cetCutoffOpen": 91,
+      "cetCutoffObc": 86,
+      "cetCutoffScSt": 74,
+      "highlights": "Data structures, databases, and AI/ML electives",
+      "synonyms": [
+        "computer",
+        "comp",
+        "cse",
+        "cs",
+        "computer science",
+        "computer engineering",
+        "computer wali",
+        "comp engg",
+        "btech computer",
+        "b.tech computer",
+        "कंप्यूटर",
+        "कॉम्प्युटर",
+        "कम्प्यूटर",
+        "कॉम्प्यूटर",
+        "कम्यूटर",
+        "सीएसई",
+        "सीएस",
+        "कॉम्प",
+        "कंप्यूटर इंजीनियरिंग"
+      ],
+      "sourceTag": "Fee Sheet 2026-27"
+    },
+    "it": {
+      "id": "it",
+      "displayName": "B.Tech Information Technology (IT)",
+      "shortName": "IT",
+      "annualTuition": 110000,
+      "intake": 60,
+      "cetCutoffOpen": 88,
+      "cetCutoffObc": 83,
+      "cetCutoffScSt": 70,
+      "highlights": "Web engineering, cloud computing, and cybersecurity",
+      "synonyms": [
+        "it",
+        "information technology",
+        "i.t",
+        "it branch",
+        "it wali",
+        "आयटी",
+        "आईटी",
+        "आइटी",
+        "इन्फॉर्मेशन",
+        "इन्फर्मेशन",
+        "इंफॉर्मेशन टेक्नोलॉजी"
+      ],
+      "sourceTag": "Fee Sheet 2026-27"
+    },
+    "mechanical": {
+      "id": "mechanical",
+      "displayName": "B.Tech Mechanical Engineering",
+      "shortName": "Mechanical",
+      "annualTuition": 95000,
+      "intake": 60,
+      "cetCutoffOpen": 72,
+      "cetCutoffObc": 65,
+      "cetCutoffScSt": 55,
+      "highlights": "CAD/CAM, thermal engineering, and robotics",
+      "synonyms": [
+        "mechanical",
+        "mech",
+        "mechanical engineering",
+        "mech branch",
+        "mechanical wali",
+        "मेकॅनिकल",
+        "मैकेनिकल",
+        "मेकेनिकल",
+        "मकेनिकल",
+        "मेक"
+      ],
+      "sourceTag": "Fee Sheet 2026-27"
+    }
+  },
+  "hostel": {
+    "annualFee": 60000,
+    "includesMess": true,
+    "separateBoysGirls": true,
+    "installmentsAllowed": 2,
+    "sourceTag": "Hostel Fee Circular 2026-27"
+  },
+  "eligibility": {
+    "minPcmPercentage": {
+      "Open": 50,
+      "OBC": 45,
+      "SC": 45,
+      "ST": 45,
+      "EWS": 45
+    },
+    "acceptedExams": [
+      "MHT-CET",
+      "JEE Main"
+    ],
+    "meritNote": "Meeting minimum criteria makes you eligible to apply; final admission depends on merit rank and seat cutoff.",
+    "sourceTag": "Eligibility Rules 2026-27"
+  },
+  "scholarships": {
+    "incomeLimitForHalfWaiver": 250000,
+    "halfWaiverPercent": 50,
+    "govtNote": "For government scholarships (SC/ST/OBC/EWS), please apply through the official government scholarship portal and verify eligibility there.",
+    "sourceTag": "Scholarship Policy 2026-27"
+  },
+  "academics": {
+    "duration": "4 years / 8 semesters",
+    "structure": "Common first year across branches; branch-specific electives start from semester 3",
+    "studentFacultyRatio": "1:15",
+    "labs": [
+      "AI & ML Lab",
+      "IoT Lab",
+      "CAD/CAM Lab",
+      "Cyber-Security Lab"
+    ],
+    "sourceTag": "Academic Handbook 2026-27"
+  },
+  "placements": {
+    "batch": "2025-26",
+    "placedPercent": 78,
+    "medianLpa": 4.2,
+    "highestLpa": 14,
+    "recruitersCount": 40,
+    "guaranteePolicy": "SIT does not give a placement guarantee. Placements depend on student performance and recruiter criteria.",
+    "sourceTag": "Placement Summary 2025-26"
+  },
+  "admissionProcess": {
+    "steps": [
+      "Appear for MHT-CET or JEE Main",
+      "Submit online application by 30 June 2026",
+      "Complete original document verification by 10 July 2026",
+      "Pay admission fee by 20 July 2026",
+      "Attend student orientation on 1 August 2026"
+    ],
+    "sourceTag": "Admission Process 2026-27"
+  },
+  "paymentAndRefund": {
+    "modes": [
+      "UPI",
+      "Net Banking",
+      "Demand Draft"
+    ],
+    "installments": "Annual tuition can be paid in 2 instalments (July and December)",
+    "refundBefore31July": "100% refund minus ₹5,000 processing fee before 31 July 2026",
+    "refundBefore15Aug": "50% refund before 15 August 2026",
+    "refundAfter15Aug": "No refund after 15 August 2026",
+    "sourceTag": "Payment & Refund Policy 2026-27"
+  },
+  "documents": [
+    "10th Marksheet (Original + 2 copies)",
+    "12th Marksheet (Original + 2 copies)",
+    "School / Junior College Leaving Certificate (LC)",
+    "MHT-CET or JEE Main Scorecard",
+    "Caste Certificate & Validity (for OBC/SC/ST)",
+    "Income Certificate (for Scholarship / EWS)",
+    "Aadhaar Card Copy (Never share Aadhaar number or OTP on call)",
+    "Six passport-size photographs"
+  ],
+  "documentsSourceTag": "Admission Checklist 2026-27",
+  "deadlines": {
+    "application": "30 June 2026",
+    "documentVerification": "10 July 2026",
+    "feePayment": "20 July 2026",
+    "orientation": "1 August 2026",
+    "sourceTag": "Admission Calendar 2026-27"
+  },
+  "sampleQuestions": [
+    {
+      "label": "B.Tech Computer ki fees & hostel?",
+      "lang": "hinglish",
+      "text": "B.Tech Computer ki fees kitni hai, hostel milega kya?"
+    },
+    {
+      "label": "72% OBC eligibility check",
+      "lang": "hinglish",
+      "text": "Mera 12th mein bahattar percent hai, OBC category aur MHT-CET diya hai, Computer ke liye eligible hoon kya?"
+    },
+    {
+      "label": "Marathi: IT fees & scholarship",
+      "lang": "marathi",
+      "text": "मला IT branch ची फी आणि scholarship बद्दल माहिती पाहिजे, income दोन लाख आहे."
+    },
+    {
+      "label": "Documents & deadlines",
+      "lang": "hinglish",
+      "text": "Admission ke liye kaunse documents chahiye aur last date kya hai?"
+    },
+    {
+      "label": "Correction test (78%)",
+      "lang": "hinglish",
+      "text": "Nahi, 78 percent hai."
+    },
+    {
+      "label": "Bus route? (Handoff test)",
+      "lang": "hinglish",
+      "text": "Kya Shirpur se college bus chalegi?"
+    },
+    {
+      "label": "Placement kaisa hai?",
+      "lang": "hinglish",
+      "text": "Placement kaisa hai?"
+    },
+    {
+      "label": "Cancel & refund policy?",
+      "lang": "hinglish",
+      "text": "Admission cancel karun toh refund milega?"
+    }
+  ]
+}
